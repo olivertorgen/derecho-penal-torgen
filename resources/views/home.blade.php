@@ -19,7 +19,8 @@
   <main>
     <section class="intro fade-in">
       <h2>¿Qué es el Derecho Penal?</h2>
-      <p>El Derecho Penal regula las conductas consideradas delitos y establece sus consecuencias legales. Busca proteger los derechos de las personas y garantizar la justicia.</p>
+      <p>El Derecho Penal regula las conductas consideradas delitos y establece sus consecuencias
+        legales. Busca proteger los derechos de las personas y garantizar la justicia.</p>
 
       <ul>
         <li>Delitos contra las personas (homicidio, lesiones)</li>
@@ -30,16 +31,16 @@
       <p>En caso de emergencia podés comunicarte con:</p>
       <ul>
         <li><b>Policía o Fiscalía más cercana</b></li>
-        <li>Línea 137 – Violencia familiar</li>
-        <li>Línea 144 – Violencia de género</li>
+        <li>Líneas Violencia familiar y violencia de género</li>
+        <li>Agregar acá lugares en Posadas Misiones</li>
       </ul>
 
-      <a href="chatbot.html" class="button glow">Hablar con el asistente</a>
+      <a href="chatbot.html" class="button glow">Hablar con el chatbot</a>
     </section>
   </main>
 
   <footer>
-    <p>© 2025 – Proyecto Derecho y Diseño | Argentina</p>
+    <p>© 2025 – Proyecto Derecho y ECO 6 | Misiones Argentina</p>
   </footer>
 </body>
 </html>
